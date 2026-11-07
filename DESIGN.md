@@ -1,0 +1,3 @@
+# Steam monitor presentation
+
+Operational dashboard: navy background (#17212e), raised slate panels (#223247), pale text (#e7edf4), muted text (#aab8c8), blue action (#66c0f4). System sans-serif, 16px body, 28px heading. Spacing 8/16/24/32px. Content width 1100px, responsive tables scroll within their container. Native labelled inputs and buttons with visible keyboard focus. No animation. Never interpolate API/user strings into HTML; use textContent. Authentication token held only in memory, never query strings or localStorage. Tables expose headings and empty states. Cards and statistics prioritize readable data over decoration.
